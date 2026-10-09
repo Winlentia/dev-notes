@@ -5,7 +5,6 @@
 ---
 
 ### Applications
-[back to top](#readme)</br>
 Chrome ( https://www.google.com/chrome/ )</br>
 Xcode ( https://developer.apple.com/download/more/?=xcode )</br>
 VSCode ( https://code.visualstudio.com/ )</br>
@@ -17,7 +16,6 @@ MiddleClick ( https://github.com/artginzburg/MiddleClick ) </br>
 ---
 
 ### Configurations
-[back to top](#readme)
 Trackpad > Point & Click -> tap to click</br>
 Trackpad > More Gestures -> App Expose</br>
 Keyboard > Modify Keys > Caps Lock Key = Escape</br>
