@@ -13,7 +13,7 @@ fi
 
 echo "==> Updating apt and installing prerequisites (zsh, git, curl, tmux)..."
 $SUDO apt-get update -y
-$SUDO DEBIAN_FRONTEND=noninteractive apt-get install -y zsh git curl tmux
+$SUDO env DEBIAN_FRONTEND=noninteractive apt-get install -y zsh git curl tmux
 
 # Ensure config and zsh cache directories exist
 mkdir -p "$HOME/.config" "$HOME/.cache/zsh"
